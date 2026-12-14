@@ -1,12 +1,17 @@
-![CHEESE!](./src/assets/img/banner.jpg)
+![Inventoria — Product Inventory App](./src/assets/img/banner.jpg)
 
-## &nbsp;
+<h1 align="center">Inventoria — Product Inventory App</h1>
 
-<h1 align="center">Product Inventory App</h1>
+<p align="center">
+  <a href="https://inventoria-s-ab.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+  <img src="https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+</p>
 
 ## Table of Contents
 
-- [Table of Contents](#)
 - [About](#about)
 - [Prerequisites](#prerequisites)
 - [Installing](#installing)
@@ -15,20 +20,22 @@
 
 ## About
 
-**Inventoria** is a simple and efficient product inventory management application built using the latest features of **React 19** and **Next.js 15**.
+**Inventoria** is a fast, clean product inventory management web application built with **Next.js 15 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
+
+**Live Preview:** [inventoria-s-ab.vercel.app](https://inventoria-s-ab.vercel.app)
 
 ### Features
 
-- **Product Listing Page** – View a list of all products with pagination, search and filter.
-- **Product Details Page** – See detailed information for a selected product.
-- **Server-Side API Calls** – All data fetching is handled on the server using Next.js's modern data fetching strategies for better performance and SEO.
+- **Product Listing Page** – View a list of all products with server-backed pagination, debounced search, and category filters.
+- **Product Details Page** – Inspect full product specifications and pricing on dedicated detail routes.
+- **Server-Side Data Fetching** – Powered by Next.js App Router Server Components and Server Actions for strong performance and SEO.
 
 ### Tech Stack
 
-- **Next.js 15** – Leveraging App Router, Server Components, and other modern features.
-- **React 19** – Includes new built-in APIs like `use`, `useFormStatus`, and improved performance through React Compiler and Concurrent Features.
-- **Tailwind CSS** – Utility-first CSS framework for rapid UI development.
-- **TypeScript** – Ensures type safety and improved developer experience.
+- **Next.js 15** – App Router, Server Components, and Server Actions.
+- **React 19** – Modern React features with Concurrent rendering.
+- **Tailwind CSS v4** – Utility-first styling with Prettier class sorting.
+- **TypeScript** – End-to-end static type safety.
 
 ## Prerequisites
 
@@ -43,36 +50,42 @@
 
 - Clone the project
 
-  > ```bash
-  > git clone https://github.com/meinjam/inventoria-strativ
-  > cd inventoria-strativ
-  > ```
+  ```bash
+  git clone https://github.com/meinjam/inventoria-sab.git
+  cd inventoria-sab
+  ```
 
 - Install required libraries for project
 
-  > `npm install`\
-  > _or,_ \
-  > `yarn`
+  ```bash
+  npm install
+  # or
+  yarn
+  ```
 
-- Create a .env file in the root of the project and add the following:
+- Create a `.env` file in the root of the project and add the following:
 
-  > ```bash
-  > BASE_URL="https://api.escuelajs.co/api/v1"
-  > ```
+  ```bash
+  BASE_URL="https://api.escuelajs.co/api/v1"
+  ```
 
-- Run the code after installing the libraries
+- Run the development server:
 
-  > `npm run dev`\
-  > _or,_ \
-  > `yarn dev`
+  ```bash
+  npm run dev
+  # or
+  yarn dev
+  ```
 
-_Note: Now this will run the app in the development mode and Open http://localhost:3000 to view it in the default browser._
+_Open [http://localhost:3000](http://localhost:3000) to view it in your browser._
 
-- Create build file
+- Build for production:
 
-  > `npm run build` \
-  > _or,_ \
-  > `yarn build`
+  ```bash
+  npm run build
+  # or
+  yarn build
+  ```
 
 ## Third Party Dependencies
 
@@ -100,7 +113,7 @@ _Note: Now this will run the app in the development mode and Open http://localho
 ### Dev Dependencies
 
 - **_husky >= 9.1.7:_**
-  _Git hooks manager, used for setting up pre-commit/pre-push actions._
+  _Git hooks manager for pre-commit/pre-push checks._
 
 - **_prettier >= 3.5.3:_**
   _An opinionated code formatter that enforces consistent style._
@@ -122,47 +135,14 @@ _Note: Now this will run the app in the development mode and Open http://localho
 
 ## Files And Directories Tree
 
-- **_.husky :_**\
-  _Husky enhances your commits and more 🐶 woof! Automatically lint your commit messages, code, and run tests upon committing or pushing._
-- **_public :_**\
-  _Holds all public file._
-- **_src :_** \
-  _Holds js files which will be mostly edited._
-  - **_actions :_** \
-    _Holds all server-side actions like get, post requests._
-  - **_app :_** \
-    _Contains layouts, pages, and route-level logic (App Router)._
-  - **_assets :_** \
-    _Holds static files like styles and images._
-    - **_css :_**\
-      _Contains Tailwind and global CSS files._
-    - **_img :_** \
-      _Holds the required images for pages and components._
-  - **_components :_** \
-    _Reusable UI components._
-  - **_lib :_** \
-    _Shared libraries and utility functions._
-  - **_types :_** \
-    _Type definitions used across the app._
-  - **_utils :_** \
-    _Helper functions and constants._
-- **_.gitignore_**\
-  _Git ignored files_
-- **_.prettierignore_**\
-  _Files ignored by Prettier_
-- **_.prettier_**\
-  _Prettier configuration_
-- **_next-env.d.ts_**\
-  _Next.js environment type definitions_
-- **_next.config.ts_**\
-  _Next.js configuration file_
-- **_package-lock.json_**\
-  _Project dependencies_
-- **_package.json_**\
-  _Project dependencies_
-- **_postcss.config.mjs_**\
-  _PostCSS config for Tailwind_
-- **_README.md_**\
-  _Project documentation_
-- **_tsconfig.json_**\
-  _TypeScript configuration_
+- **_.husky:_** Git hooks configuration
+- **_public:_** Public static assets
+- **_src:_** Application source code
+  - **_actions:_** Server-side actions (`GET`/`POST` requests)
+  - **_app:_** Layouts, pages, and route-level logic (App Router)
+  - **_assets:_** Styles (`css/`) and images (`img/`)
+  - **_components:_** Reusable UI components
+  - **_lib:_** Shared libraries and utility functions
+  - **_types:_** TypeScript definitions
+  - **_utils:_** Helper functions and constants
+- **_next.config.ts / tsconfig.json / postcss.config.mjs:_** Core project configuration
